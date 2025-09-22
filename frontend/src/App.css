@@ -1,0 +1,134 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-size: 18px;
+
+  --Softred: hsl(10, 79%, 65%);
+  --Cyan: hsl(186, 34%, 60%);
+  --Darkbrown: hsl(25, 47%, 15%);
+  --Mediumbrown: hsl(28, 10%, 53%);
+  --Cream: hsl(27, 66%, 92%);
+  --Verypaleorange: hsl(33, 100%, 98%);
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.Header{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  width: 30vw;
+  height: 15vh;
+  background-color: var(--Softred);
+  /* padding: 10px; */
+  border: none;
+  border-radius: 15px;
+}
+
+.Header p{
+  font-size: small;
+  margin-top: 20%;
+}
+
+.Header img{
+  height: 40px;
+}
+
+.Header>div{
+  display: absolute;
+  flex-direction: column;
+  align-items: center;
+}
+
+.Body{
+  background-color: var(--Cream);
+  color: var(--Darkbrown);
+  border-radius: 15px;
+  padding: 4px;
+  width: 29.5vw;
+  margin-top: 10px;
+}
+
+.Body-div1{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.spendings{
+  height: 30vh;
+  width: 3vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.spendings>span{
+  background-color: var(--Softred);
+  border-radius: 10px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.spendings>span:hover{
+  background-color: var(--Cyan);
+}
+
+.Body-div2{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.Body-div2 div:nth-child(1) p{
+  color: var(--Mediumbrown);
+}
+
+.spending-amount{
+  background-color: var(--Darkbrown);
+  width: 100%;
+  margin-bottom:3px;
+  border-radius: 5px;
+  font-size: large;
+  font-weight: bold;
+  text-align: center;
+  color: var(--Cream);
+}
